@@ -49,6 +49,11 @@
       "id": "v0.6.4",
       "title": "Novedades en v0.6.4",
       "body": "• Soporte para fondos animados (live wallpapers): se ven detrás del inicio, se desplazan con las páginas y responden al tocar el fondo.\n• Al elegir un fondo animado desde el sistema, Refractor pasa solo a usar el fondo del sistema.\n• El vidrio refleja una imagen fija del fondo animado (Android no deja leer la animación)."
+    },
+    {
+      "id": "v0.6.5",
+      "title": "Novedades en v0.6.5",
+      "body": "• Arreglado: con un fondo animado el inicio dejaba estelas y se veía como un zoom infinito."
     }
   ]
 }
