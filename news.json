@@ -44,6 +44,11 @@
       "id": "v0.6.3",
       "title": "Novedades en v0.6.3",
       "body": "• Los bordes de la cuadrícula del inicio se alinean con la barra del dock: los contenedores y widgets pegados a los costados quedan parejos con ella. El margen lateral del dock ajusta los dos."
+    },
+    {
+      "id": "v0.6.4",
+      "title": "Novedades en v0.6.4",
+      "body": "• Soporte para fondos animados (live wallpapers): se ven detrás del inicio, se desplazan con las páginas y responden al tocar el fondo.\n• Al elegir un fondo animado desde el sistema, Refractor pasa solo a usar el fondo del sistema.\n• El vidrio refleja una imagen fija del fondo animado (Android no deja leer la animación)."
     }
   ]
 }
